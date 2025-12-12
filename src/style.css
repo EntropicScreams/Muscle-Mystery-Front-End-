@@ -1,0 +1,30 @@
+:root {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body,
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+#app {
+  height: 100%;
+  
+}
+
+body {
+  background-image: linear-gradient(rgb(54, 7, 82),rgba(85, 79, 3, 0.795));
+  /* background-image: linear-gradient(rgb(39, 9, 78),rgba(179, 156, 26, 0.904));; */
+
+}
+
+#app {
+  margin: 0 auto;
+}
+

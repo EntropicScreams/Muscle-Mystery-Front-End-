@@ -1,0 +1,111 @@
+/* /////////////////////////////// */
+
+header {
+    background-image: url(./images/blood.png);
+    background-blend-mode: multiply;
+    background-size:contain;
+    background-repeat: repeat;
+
+}
+
+
+#gameTitle {
+    display: block;
+    margin: 0 auto;
+    width: 400px;
+    height: auto;
+}
+
+#container {
+    display: block;
+    color: white;
+    font-family: monospace;
+    width: auto;
+    /* height: 100%; */
+    height: calc(100% - (6em + 137.354px));
+    /* box-sizing: border-box; */
+    padding: 3em 5em 3em;
+}
+
+/* ///////////////////////// */
+
+#leaderboard {
+    overflow-y: auto;
+    height: calc(100% - (12.8px + 30px));
+    min-width: 30%;
+    scrollbar-color: #f9f55d #4d0236;
+}
+
+#leaderboard-header {
+    font-size: 2em;
+    margin: 0 0 0.6em;
+    text-align: center;
+    letter-spacing: 20px;
+    color: #f9f55d;
+    font-family: "Arvo", serif;
+
+}
+
+#leaderboard-table {
+    width: 100%;
+    height: calc(100% - 12.8px);
+    font-size: 1.3em;
+    border-collapse: separate;
+    /* background-color:  rgb(94, 14, 83); */
+    background-color:  rgb(94, 14, 83);
+    color: black;
+}
+
+.tableColumn-header {
+    padding: 15px 0px;
+}
+
+#columns {
+    background-color: rgba(27, 1, 34, 0.616);
+    color: #f9f55d;
+    font-family: "Arvo", serif;
+
+
+}
+th {
+    text-align: center;
+    padding: 10px 0px;
+}
+td {
+    text-align: center;
+    padding: 10px 0px;
+}
+tr {
+    font-family: "Arvo", serif;
+    font-weight: 100;
+}
+
+/* td:nth-child(odd) {
+    background-color: rgba(139, 21, 143, 0.466);
+} */
+
+tr:nth-child(even) {
+    background-color: rgba(139, 21, 143, 0.616);
+}
+td:nth-child(even) {
+    background-color: rgba(221, 167, 17, 0.795);
+}
+
+
+#row:hover {
+    color: white;
+}
+
+
+#id-1 {
+    background-color: rgb(255, 208, 0);
+
+}
+
+#id-2 {
+    background-color: rgb(182, 177, 177);
+}
+
+#id-3 {
+    background-color: #b15b06;
+}
